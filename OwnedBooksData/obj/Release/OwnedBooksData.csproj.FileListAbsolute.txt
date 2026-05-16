@@ -1,0 +1,7 @@
+C:\Users\sukor\source\repos\OwnedBooksData\bin\Release\OwnedBooksData.dll.config
+C:\Users\sukor\source\repos\OwnedBooksData\bin\Release\OwnedBooksData.dll
+C:\Users\sukor\source\repos\OwnedBooksData\bin\Release\OwnedBooksData.pdb
+C:\Users\sukor\source\repos\OwnedBooksData\obj\Release\OwnedBooksData.csproj.AssemblyReference.cache
+C:\Users\sukor\source\repos\OwnedBooksData\obj\Release\OwnedBooksData.csproj.CoreCompileInputs.cache
+C:\Users\sukor\source\repos\OwnedBooksData\obj\Release\OwnedBooksData.dll
+C:\Users\sukor\source\repos\OwnedBooksData\obj\Release\OwnedBooksData.pdb

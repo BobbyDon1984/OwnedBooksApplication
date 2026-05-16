@@ -1,0 +1,15 @@
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\ValidatorTests.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\ValidatorTests.pdb
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\sukor\source\repos\ValidatorTests\bin\Release\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\sukor\source\repos\ValidatorTests\obj\Release\ValidatorTests.csproj.AssemblyReference.cache
+C:\Users\sukor\source\repos\ValidatorTests\obj\Release\ValidatorTests.csproj.CoreCompileInputs.cache
+C:\Users\sukor\source\repos\ValidatorTests\obj\Release\Validato.9A82D743.Up2Date
+C:\Users\sukor\source\repos\ValidatorTests\obj\Release\ValidatorTests.dll
+C:\Users\sukor\source\repos\ValidatorTests\obj\Release\ValidatorTests.pdb
